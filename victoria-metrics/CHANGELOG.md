@@ -1,3 +1,7 @@
+## 1.158.0
+
+- Updated to VictoriaMetrics Agent 1.158.0
+
 ## 1.157.0
 
 - Updated to VictoriaMetrics Agent 1.157.0
